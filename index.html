@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaviyarasu | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #081321;
+            color: white;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #102238;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        header h2 {
+            color: #58dec5;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #58dec5;
+        }
+
+        section {
+            padding: 65px 8%;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .home h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .home h1 span {
+            color: #58dec5;
+        }
+
+        .home p, .about p {
+            color: #aabbd0;
+            max-width: 650px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 12px 22px;
+            background: #58dec5;
+            color: #081321;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .profile {
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            background: #173a54;
+            border: 5px solid #58dec5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 65px;
+            font-weight: bold;
+            color: #58dec5;
+        }
+
+        h2.section-title {
+            color: #58dec5;
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .skills, .projects, .education {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #102238;
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid #294057;
+        }
+
+        .card h3 {
+            color: #58dec5;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #aabbd0;
+        }
+
+        .contact a {
+            color: #58dec5;
+            text-decoration: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #102238;
+            color: #aabbd0;
+        }
+
+        @media(max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 14px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .home h1 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>KAVIYARASU.</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div>
+        <h3>Hello, I'm</h3>
+        <h1>Kaviyarasu <span>A</span></h1>
+        <h2>Aspiring Cloud Engineer</h2>
+        <p>
+            Computer Science and Engineering student specializing
+            in Cyber Security. Interested in Cloud Computing,
+            Google Cloud Platform and Secure Technologies.
+        </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <div class="profile">KA</div>
+</section>
+
+<section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am pursuing B.E. Computer Science and Engineering
+        (Cyber Security) at Karpagam Academy of Higher Education.
+        I have completed a Google Cloud course and have basic
+        knowledge of GCP, Linux, Networking and Programming.
+        I enjoy learning new technologies and developing
+        practical applications.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <p>C, C++, Python (Basic), Java</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Technologies</h3>
+            <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud Computing</h3>
+            <p>GCP, Cloud Storage, Cloud Fundamentals</p>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code, Linux (Basic)</p>
+        </div>
+
+        <div class="card">
+            <h3>Other Skills</h3>
+            <p>Networking Fundamentals, UI/UX</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>Online Quiz Game</h3>
+            <p>
+                Developed a frontend quiz application with
+                dynamic questions and real-time score calculation.
+            </p>
+            <p><b>Technology:</b> HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud File Storage Using GCP</h3>
+            <p>
+                Explored cloud storage bucket configuration,
+                permissions and access control using GCP.
+            </p>
+            <p><b>Technology:</b> Google Cloud Platform</p>
+        </div>
+
+        <div class="card">
+            <h3>Student Management System</h3>
+            <p>
+                C++ application for adding and viewing student
+                records using file handling.
+            </p>
+            <p><b>Technology:</b> C++</p>
+        </div>
+
+        <div class="card">
+            <h3>AI and Blockchain-Based Secure Document Verification</h3>
+            <p>
+                Academic project exploring document verification
+                using SHA-256 hashing, blockchain, OCR and text similarity.
+            </p>
+            <p><b>Technology:</b> Python, Flask, ReactJS, Ethereum</p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="education">
+        <div class="card">
+            <h3>B.E. Computer Science</h3>
+            <p>Karpagam Academy of Higher Education</p>
+            <p>2023–2027 | CGPA: 7.61</p>
+        </div>
+
+        <div class="card">
+            <h3>Diploma - Computer Science</h3>
+            <p>Shreenivasa Polytechnic College</p>
+            <p>2021–2023 | 70%</p>
+        </div>
+
+        <div class="card">
+            <h3>SSLC</h3>
+            <p>Government Higher Secondary School</p>
+            <p>2020–2021</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>Email:
+        <a href="mailto:kavi824866@gmail.com">
+            kavi824866@gmail.com
+        </a>
+    </p>
+
+    <p>Phone: +91 9360674816</p>
+
+    <p>GitHub:
+        <a href="https://github.com/abihash" target="_blank">
+            Visit GitHub
+        </a>
+    </p>
+
+    <p>LinkedIn:
+        <a href="https://linkedin.com/in/kaviyarasu-a-a20980361"
+           target="_blank">
+            Visit LinkedIn
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Kaviyarasu A | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
